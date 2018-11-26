@@ -4,6 +4,7 @@
 パソコンに標準で搭載されるなど、最も広く使われているシリアル通信規格です。「EIA-232」とも呼ばれます。各信号線の目的やタイミングのほか、接続コネクタも規定されています（D-SUB 25ピンまたはD-SUB 9ピン）。現在は信号線の追加などで規格が改訂され、正式名称は「ANSI/EIA-232-E」。しかし、現在でも一般には「RS-232C」と呼ばれています。
 - [シリアル通信の基礎知識 - RS-232C](https://www.contec.com/jp/support/basic-knowledge/daq-control/serial-communicatin/)
 - [RaspberryPiでRS232C機器を制御した](https://qiita.com/nannja/items/9d30a810b073a97a7ae5)
+- [Welcome to pySerial’s documentation](https://pythonhosted.org/pyserial/)
 # DDS
 Direct Digital Synthesis (ダイレクトデジタル合成)：DDSは正弦波(変調または非変調)や任意波形のようなアナログ波形をデジタル生成する方式。
 直線化を実現するほとんどの場合、デジタル化された波形例が保存され、その値はD/Aコンバータにクロック出力される。クロックレートを変化させることで周波数が変わる。レート変化と利得要因への変更によって信号の変調が可能。
