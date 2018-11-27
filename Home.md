@@ -12,3 +12,4 @@ Direct Digital Synthesis (ダイレクトデジタル合成)：DDSは正弦波(�
 - [AD9833データシート](https://www.analog.com/media/jp/technical-documentation/data-sheets/AD9833_JP.pdf)
 - [AD9833やAD9851など使えるDDS7選と使い方](https://xn--p8jqu4215bemxd.com/archives/3752#DDS-4)
 - [ESP32で波形信号発生モジュールAD9833を制御してサイン波を発生させてみる](https://www.mgo-tec.com/blog-entry-esp32-ad9833-wave-generator-sign.html)
+- [プログラマブル波形発生器「AD9833」による三角波/サイン波の発生](https://tomosoft.jp/design/?p=11811)
