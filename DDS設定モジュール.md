@@ -1,4 +1,5 @@
-# DDS モジュール AD9833 設定方法(簡易説明)
+# DDSモジュールAD9833設定方法(簡易説明)
+[詳しいリンク](https://www.analog.com/media/jp/technical-documentation/application-notes/AN-1070_jp.pdf)
 ### 1.周波数設定データの計算方法
 設定データ=入力周波数(設定したい周波数=1Hz単位)÷25,000,000×2 の 28 乗
 ### 2.DDS に送信するデータ(周波数レジスタは 2 個ありますが、1 のみ使用しています)
