@@ -4,4 +4,5 @@
 パソコンに標準で搭載されるなど、最も広く使われているシリアル通信規格です。「EIA-232」とも呼ばれます。各信号線の目的やタイミングのほか、接続コネクタも規定されています（D-SUB 25ピンまたはD-SUB 9ピン）。現在は信号線の追加などで規格が改訂され、正式名称は「ANSI/EIA-232-E」。しかし、現在でも一般には「RS-232C」と呼ばれています。
 - [シリアル通信の基礎知識 - RS-232C](https://www.contec.com/jp/support/basic-knowledge/daq-control/serial-communicatin/)
 - [RaspberryPiでRS232C機器を制御した](https://qiita.com/nannja/items/9d30a810b073a97a7ae5)
+- [Pythonとハードウェア　PythonでRS232Cを利用する](https://qiita.com/nonbiri15/items/2211547da4dc9abcc321)
 - [Welcome to pySerial’s documentation](https://pythonhosted.org/pyserial/)
