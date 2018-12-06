@@ -1,3 +1,5 @@
+## USB
+`/dev/ttyUSB0`
 ## コマンド
 - ### shutdown
 `sudo shutdown -h now`
