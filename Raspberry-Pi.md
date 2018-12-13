@@ -1,4 +1,9 @@
-# Raspberry Pi to DDS modules
+# Input
+## Spidev
+
+### MCP3008
+- [データシート](http://akizukidenshi.com/download/ds/microchip/mcp3008.pdf)
+# Output
 ## シリアル通信
 データを送受信するための伝送路を1本、または2本使用して、データを1ビットずつ連続的に送受信する通信方式です。少ない信号線での接続が可能であるため、線材や中継装置のコストが抑えられるなどのメリットがあります。
 ## RS-232C
