@@ -1,6 +1,7 @@
 # Input
 ## Spidev
 - [SPIインターフェースの使い方](https://toragi.cqpub.co.jp/Portals/0/backnumber/2006/06/p153-154.pdf)
+- [Raspberry PiでA/DコンバーターMCP3002を使ってAD変換をしました](http://tekitoh-memdhoi.info/views/745)
 ### MCP3008
 - [データシート](http://akizukidenshi.com/download/ds/microchip/mcp3008.pdf)
 # Output
