@@ -2,8 +2,12 @@
 ## Spidev
 - [SPIインターフェースの使い方](https://toragi.cqpub.co.jp/Portals/0/backnumber/2006/06/p153-154.pdf)
 - [Raspberry PiでA/DコンバーターMCP3002を使ってAD変換をしました](http://tekitoh-memdhoi.info/views/745)
+## 資料
 ### MCP3008
-- [データシート](http://akizukidenshi.com/download/ds/microchip/mcp3008.pdf)
+- [MCP3008データシート](http://akizukidenshi.com/download/ds/microchip/mcp3008.pdf)
+### ASCIIコード
+先頭の0xは16進数で表すための数字
+- [ASCIIコード表](http://www3.nit.ac.jp/~tamura/ex2/ascii.html)
 # Output
 ## シリアル通信
 データを送受信するための伝送路を1本、または2本使用して、データを1ビットずつ連続的に送受信する通信方式です。少ない信号線での接続が可能であるため、線材や中継装置のコストが抑えられるなどのメリットがあります。
